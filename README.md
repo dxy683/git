@@ -14,5 +14,6 @@ cd git
 ```
 .
 ├── README.md
-└── .gitignore
+├── .gitignore
+└── 路标/          # 阶段计划、周复盘与进度记录
 ```
